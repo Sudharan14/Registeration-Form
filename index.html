@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center><h1>Course Registeration Form</h1></center>
+    <form action="/Response.html">
+    <fieldset>
+        <table>
+             <legend>Personal Details</legend>
+            <tr>
+                <td> <label for="firstname">First Name</label></td>
+                <td> <input type="text" name="firstname" id="fn" placeholder="Eg:Mercy" required/> </br></td>
+            </tr>
+            <tr>
+                <td> <label type="surname">Sur Name</label></td>
+                <td> <input type="text" name="surname" id="sn" placeholder="Eg:Katika or K" required/> </td>
+            </tr>
+            <tr>
+                <td> <label for="Mobilenumber">Mobile Number</label></td>
+                <td> <input type="tel" placeholder="Eg:7416376399" required/></td>
+            </tr>
+            <tr>
+                <td> <label for="email">Email</label></td>
+                <td> <input type="email" placeholder="Eg:katikasudharani83@gmail.com" required/></td>
+            </tr>
+            <tr>
+                <td> <label for="password">Password</label></td>
+                <td> <input type="password" placeholder="Eg:Mercy@14" required/></td>
+            </tr>
+            <tr>
+                <td> <label for="password">Confirm Password</label></td>
+                <td> <input type="password" placeholder="Eg:Mercy@14" required/></td>
+            </tr>
+            <tr>
+                <td> <label for="DOB">DOB</label></td>
+                <td> <input type="date" placeholder="Eg:14/10/2003" required/></td>
+            </tr>
+            <tr>
+                <td> <label for="gender">GENDER</label></td>
+                <td> <input type="radio" name="gender" value="male" required><label for="">MALE</label>
+                <input type="radio" name="gender" value="female" required><label for="">FEMALE</label>
+                <input type="radio" name="gender" value="others" required><label for="">OTHERS</label>
+                </td>
+            </tr>
+            <tr>
+                <td> <label for="selectcountry">Select Country</label>
+                <td> <select name="country" id="India" required>
+                    <option type="India">INDIA</option>
+                    <option type="Russia">RUSSIA</option>
+                    <option type="Australia">AUSTRALIA</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td> <label for="upload document">Upload File</label></td>
+                <td> <input type="file" required/></td>
+            </tr>
+            <tr>
+                <td> <input type="reset" required/></td>
+            </tr>
+        </table>
+    </fieldset>
+        <fieldset>
+        <table>
+            <legend>Course Details</legend>
+            <tr>
+                <td> <label for="select course">Select Course</label></td>
+                <td> <select name="course" required>
+                    <option type="fullstackjava">Full Stack Java</option>
+                    <option type="fullstackpython">Full Stack Python</option>
+                    <option type="fullstackmern">Full Stack Mern</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td> <label for="mode">Mode</label></td>
+                <td><input type="radio" name="mode" value="online" required><label for="Online">ONLINE</label>
+                    <input type="radio" name="mode" value="offline" required><label for="Offline">OFFLINE</label></td>
+            </tr>
+            <tr>
+                <td> <label for="query">Any Query</label></td>
+                <td> <textarea name="query" id="query" placeholder="Type your query here...."></textarea></td>
+            </tr>
+            <tr>
+                <td> <input type="submit" required/></td>
+            </tr>
+        </table>
+        </fieldset>
+    </form>
+</body>
+</html>
